@@ -39,3 +39,5 @@ merging и Require status checks to pass (lint, test).
 Если локального образа нет, он скачивается из ghcr.io: сделайте пакет публичным
 или выполните `sudo docker login ghcr.io`.
 Порты те же, что при локальном запуске, поэтому сначала выполните `docker compose down`.
+
+CI/CD check
